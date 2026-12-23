@@ -127,6 +127,13 @@
         padding: 0 20px;
       }
 
+      @media (min-width: 1400px) {
+        .container {
+          max-width: 1400px;
+          padding: 0 40px;
+        }
+      }
+
       /* Header */
       header {
         background: #000000;
@@ -389,7 +396,7 @@
         position: relative;
         animation: fadeIn 1s ease 0.4s forwards;
         opacity: 0;
-        max-width: 420px;
+        max-width: 480px;
         justify-self: center;
       }
 
@@ -566,7 +573,7 @@
       }
 
       .feature-video {
-        max-width: 420px;
+        max-width: 480px;
         justify-self: center;
         width: 100%;
       }
@@ -578,6 +585,16 @@
         border-radius: 12px;
         box-shadow: 0 32px 64px rgba(0, 0, 0, 0.5);
         border: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      .feature-video-portrait {
+        max-width: 320px;
+      }
+
+      @media (min-width: 1400px) {
+        .feature-video-portrait {
+          max-width: 380px;
+        }
       }
 
       .feature-text .subtitle {
@@ -629,7 +646,7 @@
       }
 
       .feature-graphic {
-        max-width: 540px;
+        max-width: 600px;
         justify-self: center;
         width: 100%;
       }
@@ -990,6 +1007,54 @@
         }
       }
 
+      /* Wide desktop polish */
+      @media (min-width: 1400px) {
+        .hero {
+          padding: 140px 0 120px;
+        }
+
+        .hero-content {
+          gap: 100px;
+        }
+
+        .hero-text h1 {
+          font-size: 4.5rem;
+        }
+
+        .hero-text p {
+          font-size: 1.15rem;
+        }
+
+        .showcase {
+          padding: 120px 0 140px;
+        }
+
+        .section-header h2 {
+          font-size: 3rem;
+        }
+
+        .section-header p {
+          font-size: 1.15rem;
+          max-width: 600px;
+        }
+
+        .feature-text h2 {
+          font-size: 3rem;
+        }
+
+        .feature-text p {
+          font-size: 1.15rem;
+        }
+
+        .feature-split {
+          gap: 100px;
+        }
+
+        .video-caption {
+          font-size: 1.15rem;
+        }
+      }
+
       /* === Swarm coordination animation (inlined) === */
       .swarm-host {
         position: relative;
@@ -1204,6 +1269,34 @@
               by threat, and engaging each in sequence at machine reaction
               speed.
             </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Lab Footage Section -->
+    <section class="showcase" id="lab-footage">
+      <div class="container">
+        <div class="feature-split feature-split-reverse">
+          <div class="feature-text">
+            <p class="subtitle">AI-Guided Control</p>
+            <h2>Coordinated Defense Against Swarms</h2>
+            <p>
+              Excubitor's AI manages single or multiple turrets as a
+              coordinated defense network. The system supports both
+              human-in-the-loop operation — where an operator confirms
+              each engagement — and fully autonomous human-on-the-loop
+              mode, where the AI acts independently while a supervisor
+              monitors and can intervene at any time.
+            </p>
+          </div>
+          <div class="feature-video feature-video-portrait">
+            <video controls playsinline preload="metadata">
+              <source src="LabFootage.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
           </div>
         </div>
       </div>
